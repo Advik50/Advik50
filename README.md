@@ -1,25 +1,21 @@
 # Hi, I'm Advik Kumar Gupta 👋
 
-First-year Engineering student at **JIIT Noida**, building things at the intersection of code and product — from DSA problems to client-facing web apps.
+Second-year **Robotics & AI (R&AI)** student at **JIIT Noida**, building things at the intersection of code and problem-solving.
 
 ---
 
 ### 🔭 What I'm doing right now
-- 🎓 Studying **Computer Science & Engineering fundamentals** — physics, math, and core CS coursework at JIIT
-- 🧠 Solid in **C++**, now going deep on **Python** — and taking my **DSA practice into Python**
-- 🚀 Founder of **[Webluv](https://github.com/Advik50)** — a web design agency building and selling websites to international clients
+- 🎓 Studying **Robotics & Artificial Intelligence** at JIIT Noida
+- 🧠 Know **C++**, currently learning **Python** — taking my **DSA practice into Python**
 - 🌍 Open to **open-source collaboration** and internship / placement opportunities
 
 ---
 
 ### 💡 Featured Project
 
-**[SENTINEL](https://github.com/Advik50)** — a real-time Earth events tracking web app
-- Pulls live data from **NASA EONET** and **USGS** APIs
-- Visualizes global events (wildfires, storms, earthquakes) on an interactive **Leaflet.js** map
-- Built with **C++** and **Python**
-
-> *Add a live demo link and repo link here once ready — recruiters click projects before anything else.*
+**[Intervuly-AI](https://github.com/Advik50/intervuly-ai)** — an AI-powered interview preparation platform
+- Analyzes resumes, generates personalized interview questions, and gives AI-powered feedback on answers
+- Built with **Python**, **Streamlit**, **Groq API**, **Llama 3.1**, and OCR (Tesseract, PDFPlumber, PDF2Image, Pytesseract)
 
 ---
 
@@ -27,6 +23,10 @@ First-year Engineering student at **JIIT Noida**, building things at the interse
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=cpp,py,c,git,github" alt="tools" />
+</p>
+
+<p align="left">
+<strong>Also working with:</strong> Streamlit · Groq API · Llama 3.1 · Tesseract OCR
 </p>
 
 ---
@@ -48,4 +48,4 @@ First-year Engineering student at **JIIT Noida**, building things at the interse
 <a href="https://instagram.com/advik_kg" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
 </p>
 
-*Fun fact: I run a web design agency on the side — turns out client feedback is the fastest way to learn how to write useful code that actually ships.*
+*Fun fact: I think I have good humour — you'll have to open a PR to find out.*
